@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\bin\Debug\net6.0\HiveMindAPI.Domain.deps.json
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\bin\Debug\net6.0\HiveMindAPI.Domain.dll
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\bin\Debug\net6.0\HiveMindAPI.Domain.pdb
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\HiveMindAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\HiveMindAPI.Domain.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\HiveMindAPI.Domain.AssemblyInfo.cs
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\HiveMindAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\HiveMindAPI.Domain.dll
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\refint\HiveMindAPI.Domain.dll
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\HiveMindAPI.Domain.pdb
+C:\Users\HP\Desktop\HiveMind\HiveMindAPI\Core\HiveMindAPI.Domain\obj\Debug\net6.0\ref\HiveMindAPI.Domain.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "rYTBAOp3O2UmAvoHFY6HX1o78bOF/MjGd1J1Ncrhrqo=",
+  "Source": "HiveMindAPI.API",
+  "BasePath": "_content/HiveMindAPI.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
